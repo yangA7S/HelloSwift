@@ -6,14 +6,18 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3D2BE73230E4D360000A68BC /* CounterKit in Frameworks */ = {isa = PBXBuildFile; productRef = 3D2BE73130E4D360000A68BC /* CounterKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		3D2BE71930E4D350000A68BC /* HelloSwift.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HelloSwift.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		3D2BE71B30E4D350000A68BC /* HelloSwift */ = {
+		3D2BE71B30E4D350000A68BC /* App */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = HelloSwift;
+			path = App;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3D2BE73230E4D360000A68BC /* CounterKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -32,7 +37,7 @@
 		3D2BE71030E4D350000A68BC = {
 			isa = PBXGroup;
 			children = (
-				3D2BE71B30E4D350000A68BC /* HelloSwift */,
+				3D2BE71B30E4D350000A68BC /* App */,
 				3D2BE71A30E4D350000A68BC /* Products */,
 			);
 			sourceTree = "<group>";
@@ -61,10 +66,11 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				3D2BE71B30E4D350000A68BC /* HelloSwift */,
+				3D2BE71B30E4D350000A68BC /* App */,
 			);
 			name = HelloSwift;
 			packageProductDependencies = (
+				3D2BE73130E4D360000A68BC /* CounterKit */,
 			);
 			productName = HelloSwift;
 			productReference = 3D2BE71930E4D350000A68BC /* HelloSwift.app */;
@@ -94,6 +100,9 @@
 			);
 			mainGroup = 3D2BE71030E4D350000A68BC;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				3D2BE73030E4D360000A68BC /* XCLocalSwiftPackageReference "Packages/SDK" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 3D2BE71A30E4D350000A68BC /* Products */;
 			projectDirPath = "";
@@ -272,6 +281,7 @@
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_INTEROP_MODE = objcxx;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -304,6 +314,7 @@
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_INTEROP_MODE = objcxx;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -332,6 +343,21 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		3D2BE73030E4D360000A68BC /* XCLocalSwiftPackageReference "Packages/SDK" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/SDK;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3D2BE73130E4D360000A68BC /* CounterKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3D2BE73030E4D360000A68BC /* XCLocalSwiftPackageReference "Packages/SDK" */;
+			productName = CounterKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 3D2BE71130E4D350000A68BC /* Project object */;
 }
